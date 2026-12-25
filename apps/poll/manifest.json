@@ -1,0 +1,117 @@
+{
+ "key": "poll",
+ "version": "1.0.0",
+ "name": {
+  "en": "Poll",
+  "fr": "Sondage"
+ },
+ "description": {
+  "en": "Ask a question and see the votes live.",
+  "fr": "Posez une question et voyez les votes en direct."
+ },
+ "icon": "bar-chart-3",
+ "surfaces": [
+  "meeting_panel"
+ ],
+ "elements": {
+  "question": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "text",
+    "options"
+   ],
+   "properties": {
+    "type": {
+     "const": "question"
+    },
+    "text": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "options": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 10,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "text"
+      ],
+      "properties": {
+       "id": {
+        "type": "string",
+        "maxLength": 20
+       },
+       "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+       }
+      }
+     }
+    },
+    "multi": {
+     "type": "boolean"
+    },
+    "closed": {
+     "type": "boolean"
+    },
+    "author": {
+     "type": "string",
+     "maxLength": 80
+    }
+   }
+  },
+  "vote": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "question",
+    "choice"
+   ],
+   "properties": {
+    "type": {
+     "const": "vote"
+    },
+    "question": {
+     "type": "string",
+     "maxLength": 80
+    },
+    "choice": {
+     "type": "array",
+     "maxItems": 10,
+     "items": {
+      "type": "string",
+      "maxLength": 20
+     }
+    },
+    "author": {
+     "type": "string",
+     "maxLength": 80
+    }
+   }
+  }
+ },
+ "permissions": [
+  "state",
+  "presence"
+ ],
+ "guests": "edit",
+ "starters": [
+  {
+   "key": "blank",
+   "name": {
+    "en": "New poll",
+    "fr": "Nouveau sondage"
+   },
+   "elements": {}
+  }
+ ],
+ "maxBytes": 262144
+}

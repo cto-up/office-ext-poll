@@ -1,0 +1,18 @@
+{
+  "contract": 1,
+  "id": "com.ctoup.poll",
+  "prefix": "ctoup_poll",
+  "for": "team",
+  "version": "1.0.0",
+  "name": { "en": "Poll", "fr": "Sondage" },
+  "description": {
+    "en": "Ask a question and see the votes live.",
+    "fr": "Posez une question et voyez les votes en direct."
+  },
+  "icon": "vote",
+  "gets": [
+    { "en": "Everyone in the meeting votes, and sees the result at once", "fr": "Tous les participants votent, et voient le résultat aussitôt" },
+    { "en": "The result stays with the meeting", "fr": "Le résultat reste avec la réunion" }
+  ],
+  "apps": ["poll"]
+}

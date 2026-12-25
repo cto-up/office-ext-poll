@@ -1,0 +1,31 @@
+{
+  "name": "office-ext-poll",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "office-ext dev",
+    "build": "vite build",
+    "test": "vue-tsc --noEmit && vitest run && vite build",
+    "check": "office-ext check --catalog",
+    "pack": "vite build && office-ext pack",
+    "submit": "vite build && office-ext submit"
+  },
+  "dependencies": {
+    "office-app-sdk": "^0.1.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "ajv": "^8.17.1",
+    "happy-dom": "^20.0.0",
+    "office-ext": "^0.1.0",
+    "typescript": "~5.7.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^4.0.18",
+    "vue-tsc": "^2.1.10"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "q-m1x2aaa": {
+    "type": "question",
+    "text": "What should we do first?",
+    "options": [{ "id": "o1", "text": "Pricing" }, { "id": "o2", "text": "Hiring" }],
+    "multi": false,
+    "closed": true,
+    "author": "ana"
+  },
+  "vote:ana:q-m1x2aaa": { "type": "vote", "question": "q-m1x2aaa", "choice": ["o1"], "author": "ana" },
+  "vote:guest_1f2e:q-m1x2aaa": { "type": "vote", "question": "q-m1x2aaa", "choice": ["o1"], "author": "guest:1f2e" },
+  "vote:bob:q-m1x2aaa": { "type": "vote", "question": "q-m1x2aaa", "choice": [], "author": "bob" },
+  "q-m1x3bbb": {
+    "type": "question",
+    "text": "Which days?",
+    "options": [{ "id": "o1", "text": "Monday" }, { "id": "o2", "text": "Tuesday" }, { "id": "o3", "text": "Friday" }],
+    "multi": true,
+    "author": "ana"
+  },
+  "vote:ana:q-m1x3bbb": { "type": "vote", "question": "q-m1x3bbb", "choice": ["o1", "o3"], "author": "ana" },
+  "vote:bob:q-m1x3bbb": { "type": "vote", "question": "q-m1x3bbb", "choice": ["o3"], "author": "bob" }
+}
