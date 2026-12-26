@@ -4,9 +4,11 @@ import { mount } from "@vue/test-utils";
 import Ajv from "ajv";
 import type { AppElement, OfficeApp } from "office-app-sdk";
 import { describe, expect, it } from "vitest";
-import manifest from "../apps/poll/manifest.json";
+import extension from "../extension.json";
 import App from "../panel/src/App.vue";
 import saved from "./made-with-1.0.0.json";
+
+const [manifest] = extension.apps;
 
 const elements = saved as unknown as Record<string, AppElement>;
 

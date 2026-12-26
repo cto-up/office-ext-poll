@@ -19,7 +19,6 @@ export default defineConfig(({ mode }) => ({
   ],
   build: {
     outDir: at("apps/poll"),
-    // manifest.json is there too.
     emptyOutDir: false,
     assetsInlineLimit: 100_000_000,
     cssCodeSplit: false,
