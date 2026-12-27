@@ -1,7 +1,7 @@
 {
   "id": "com.ctoup.poll",
   "prefix": "ctoup_poll",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "name": {
     "en": "Poll",
     "fr": "Sondage"
@@ -10,6 +10,9 @@
     "en": "Ask a question and see the votes live.",
     "fr": "Posez une question et voyez les votes en direct."
   },
+  "author": "CTO UP",
+  "category": "decide",
+  "source": "https://github.com/cto-up/office-ext-poll",
   "icon": "vote",
   "gets": [
     {
