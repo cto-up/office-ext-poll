@@ -131,8 +131,8 @@
 
 <script setup lang="ts">
 import { computed, nextTick, onMounted, reactive, ref } from "vue";
-import type { OfficeApp } from "office-app-sdk";
-import type { OfficeField } from "office-app-sdk/parts";
+import type { OfficeApp } from "office-ext-sdk";
+import type { OfficeField } from "office-ext-sdk/parts";
 import {
   choose,
   fits,

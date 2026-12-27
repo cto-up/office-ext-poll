@@ -3,7 +3,7 @@ import { choose, questions, tally, voteId, type Question } from "../panel/src/po
 import {
   applyOps,
   type AppElement,
-} from "office-app-sdk";
+} from "office-ext-sdk";
 
 const q: Question & { id: string } = {
   id: "q-1",

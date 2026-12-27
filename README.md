@@ -5,7 +5,7 @@ An extension of Office: ask a question in a meeting and see the votes live. It s
 | File | Holds |
 | --- | --- |
 | `extension.json` | What the extension is, and what a poll holds |
-| `panel/` | The panel, in Vue, on [`office-app-sdk`](https://www.npmjs.com/package/office-app-sdk) |
+| `panel/` | The panel, in Vue, on [`office-ext-sdk`](https://www.npmjs.com/package/office-ext-sdk) |
 | `apps/poll/index.html` | The panel as Office takes it, which `npm run build` writes |
 | `test/made-with-1.0.0.json` | A poll made with 1.0.0, which each version must open the same |
 

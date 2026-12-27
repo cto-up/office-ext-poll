@@ -2,7 +2,7 @@
 // that changes what a poll holds, and never edit an older one.
 import { mount } from "@vue/test-utils";
 import Ajv from "ajv";
-import type { AppElement, OfficeApp } from "office-app-sdk";
+import type { AppElement, OfficeApp } from "office-ext-sdk";
 import { describe, expect, it } from "vitest";
 import extension from "../extension.json";
 import App from "../panel/src/App.vue";

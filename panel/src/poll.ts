@@ -2,7 +2,7 @@
  * The poll's model: questions, and one vote element per voter per question, so
  * two people voting at once never overwrite each other.
  */
-import type { AppElement, AppOp } from "office-app-sdk";
+import type { AppElement, AppOp } from "office-ext-sdk";
 
 export interface Question extends AppElement {
   type: "question";
